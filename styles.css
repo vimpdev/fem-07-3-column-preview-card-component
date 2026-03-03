@@ -20,11 +20,16 @@ html {
   box-sizing: border-box;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: inherit;
 }
 
-body, h1, h2, p {
+body,
+h1,
+h2,
+p {
   margin: 0;
 }
 
@@ -38,7 +43,7 @@ a {
 :root {
   --gold-500: hsl(31, 77%, 36%);
   --cyan-800: hsl(184, 100%, 22%);
-  --green-950: hsl(179, 100%, 13%);
+  --green-950: #004241;
   --gray-100: hsl(0, 0%, 95%);
   --white: hsl(0, 0%, 100%);
   --ff-heading: 'Big Shouldeers', sans-serif;
@@ -94,8 +99,15 @@ footer {
       background-color: currentColor;
       transition: inline-size .25s ease-in-out;
     }
-    &:hover::after {
+
+    &:hover::after,
+    &:focus-visible::after {
       inline-size: 0;
+    }
+
+    &:focus-visible {
+      outline: 2px dotted currentColor;
+      outline-offset: 2px;
     }
   }
 }
@@ -108,12 +120,12 @@ footer {
   padding-bottom: calc(5.5rem - 5.0625rem);
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: 
-  "sedans"
-  "suvs"
-  "luxury";
+  grid-template-areas:
+    "sedans"
+    "suvs"
+    "luxury";
 
-  @media (width >= 64rem) {
+  @media (width >=64rem) {
     max-inline-size: 57.5625rem;
     grid-template-columns: repeat(3, 1fr);
     grid-template-areas: "sedans suvs luxury";
@@ -123,12 +135,12 @@ footer {
 .card {
   padding: 3rem;
   background-color: var(--color);
-  
+
   img {
     block-size: 2.5rem;
     inline-size: auto;
   }
-  
+
   h2 {
     margin-top: 1.95rem;
     font-family: var(--ff-heading);
@@ -138,7 +150,7 @@ footer {
     color: var(--gray-100);
     line-height: 1.2;
   }
-  
+
   p {
     margin-top: 1.55rem;
     font-size: 0.9375rem;
@@ -159,7 +171,7 @@ footer {
     border-radius: 2em;
     transition: color .25s ease-in-out, background-color .25s ease-in-out;
 
-    @media (width >= 64rem) {
+    @media (width >=64rem) {
       margin-top: 5.2rem;
     }
 
@@ -168,6 +180,7 @@ footer {
       background-color: transparent;
       color: var(--white);
     }
+
     &:focus-visible {
       outline: 2px dotted currentColor;
       outline-offset: 3px;
@@ -175,11 +188,11 @@ footer {
 
   }
 
-  @media (width >= 48rem) {
+  @media (width >=48rem) {
     padding-inline: 5rem;
   }
 
-  @media (width >= 64rem) {
+  @media (width >=64rem) {
     padding-inline: 3rem;
   }
 }
@@ -189,7 +202,7 @@ footer {
   grid-area: sedans;
   border-radius: var(--radius) var(--radius) 0 0;
 
-  @media (width >= 64rem) {
+  @media (width >=64rem) {
     border-radius: var(--radius) 0 0 var(--radius);
   }
 }
@@ -204,8 +217,7 @@ footer {
   grid-area: luxury;
   border-radius: 0 0 var(--radius) var(--radius);
 
-  @media (width >= 64rem) {
+  @media (width >=64rem) {
     border-radius: 0 var(--radius) var(--radius) 0;
   }
 }
-
