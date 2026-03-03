@@ -43,7 +43,7 @@ Users should be able to:
 ## 🔗 Links
 
 - 🌎 [Live Demo](https://vimpdev.github.io/fem-07-3-column-preview-card-component/)
-<!-- - 🧑‍💻 [View solution on Frontend Mentorsolution](https://your-solution-url.com) -->
+- 🧑‍💻 [View solution on Frontend Mentor](https://www.frontendmentor.io/solutions/3-column-preview-card-component-mobile-first-and-accessible-2e1Mv1Ndpl)
 
 ---
 
@@ -90,9 +90,9 @@ Accessibility was intentionally prioritized:
 
 ## 📖 Useful Resources
 
-* [W3C – Decorative Images](https://www.w3.org/WAI/tutorials/images/decorative/) – Official guidance on when and why to use `alt=""`.
-* [MDN – CSS Nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting) – Documentation for native CSS nesting.
-* [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) – For validating color accessibility.
+- [W3C – Decorative Images](https://www.w3.org/WAI/tutorials/images/decorative/) – Official guidance on when and why to use `alt=""`.
+- [MDN – CSS Nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting) – Documentation for native CSS nesting.
+- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) – For validating color accessibility.
 
 ---
 
@@ -100,10 +100,10 @@ Accessibility was intentionally prioritized:
 
 AI was used as a **technical assistant and reviewer**, not as an automatic generator.
 
-* Reviewed semantic structure.
-* Validated accessibility decisions.
-* Helped refine commit strategy.
-* Assisted in improving documentation quality.
+- Reviewed semantic structure.
+- Validated accessibility decisions.
+- Helped refine commit strategy.
+- Assisted in improving documentation quality.
 
 All implementation decisions were reviewed and understood before being applied.
 
@@ -111,7 +111,7 @@ All implementation decisions were reviewed and understood before being applied.
 
 ## 👤 Author
 
-* Frontend Mentor – [@vimpdev](https://www.frontendmentor.io/profile/vimpdev)
+- Frontend Mentor – [@vimpdev](https://www.frontendmentor.io/profile/vimpdev)
 ---
 
 ## 🧠 Reflection
