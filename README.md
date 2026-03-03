@@ -1,122 +1,125 @@
-# Frontend Mentor - 3-column preview card component solution
+# 🚀 Frontend Mentor - 3-column preview card component solution
 
-This is a solution to the [3-column preview card component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/3column-preview-card-component-pH92eAR2-). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is my solution to the [3-column preview card component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/3column-preview-card-component-pH92eAR2-).  
+A responsive, accessible and mobile-first implementation focused on semantic HTML and modern CSS features.
 
-## Table of contents
+---
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
+## 🎬 Demo
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+![Animated demo showing responsive behavior and interaction states](./docs/demo.gif)
 
-## Overview
+---
 
-### The challenge
+## 🎯 The challenge
 
 Users should be able to:
 
 - View the optimal layout depending on their device's screen size
 - See hover states for interactive elements
 
-### Screenshot
+---
 
-![](./screenshot.jpg)
+## 📸 Screenshot
 
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
+### 📱 Mobile
 
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
+![Mobile layout preview](./docs/mobile-default.avif)
 
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
+### 📲 Tablet
 
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![Tablet layout preview](./docs/tablet-default.avif)
 
-### Links
+### 🖥️ Desktop
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+![Desktop layout preview](./docs/desktop-default.avif)
 
-## My process
+### 🖥️ Desktop - Hover & Focus-Visible
 
-### Built with
+![Desktop interaction state showing hover and focus-visible styles](./docs/desktop-interaction.avif)
 
-- Semantic HTML5 markup
+---
+
+## 🔗 Links
+
+- 🌎 [Live Demo](https://vimpdev.github.io/fem-07-3-column-preview-card-component/)
+<!-- - 🧑‍💻 [View solution on Frontend Mentorsolution](https://your-solution-url.com) -->
+
+---
+
+## 🛠️ Built with
+
+- Semantic HTML5
+- Accessible semantic HTML (minimal ARIA usage)
 - CSS custom properties
+- Native CSS Nesting
 - Flexbox
-- CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+- Improved color contrast for accessibility compliance
 
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+---
 
-### What I learned
+## ♿ Accessibility Decisions
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+Accessibility was intentionally prioritized:
 
-To see how you can add code snippets, see below:
+- Implemented a reusable `.visually-hidden` utility class to provide accessible labels for screen readers while keeping content visually hidden.
+- Decorative images use `alt=""` following W3C guidelines to prevent redundant announcements.
+- Improved the original `gold` color to increase contrast and meet better readability standards.
+- Clear focus and hover states for interactive elements.
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
+---
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+## 📚 What I learned
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+- How to use native CSS Nesting effectively without preprocessors.
+- Why `alt=""` is required for purely decorative images.
+- How small color adjustments significantly improve accessibility.
+- The importance of semantic structure over div-heavy layouts.
+- How to treat README files as part of the professional presentation of a project.
 
-### Continued development
+---
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+## 🔄 Continued Development
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+- Deepen knowledge of WCAG contrast requirements.
+- Explore automated accessibility testing tools.
+- Continue refining semantic HTML patterns.
 
-### Useful resources
+---
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+## 📖 Useful Resources
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+* [W3C – Decorative Images](https://www.w3.org/WAI/tutorials/images/decorative/) – Official guidance on when and why to use `alt=""`.
+* [MDN – CSS Nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting) – Documentation for native CSS nesting.
+* [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) – For validating color accessibility.
 
-### AI Collaboration
+---
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+## 🤖 AI Collaboration
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+AI was used as a **technical assistant and reviewer**, not as an automatic generator.
 
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+* Reviewed semantic structure.
+* Validated accessibility decisions.
+* Helped refine commit strategy.
+* Assisted in improving documentation quality.
 
-## Author
+All implementation decisions were reviewed and understood before being applied.
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+---
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
+## 👤 Author
 
-## Acknowledgments
+* Frontend Mentor – [@vimpdev](https://www.frontendmentor.io/profile/vimpdev)
+---
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
+## 🧠 Reflection
 
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+This project reinforces that even small UI components are opportunities to practice:
+
+- Semantic discipline
+- Accessibility awareness
+- Modern CSS capabilities
+- Clean project documentation
+- Building small components with intention is helping me grow as a frontend developer.
